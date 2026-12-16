@@ -1,0 +1,17 @@
+# Raw data (do not commit patient/appointment data)
+*.csv
+*.zip
+
+# Excel/temp
+~$*
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db

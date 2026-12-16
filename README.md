@@ -2,6 +2,8 @@
 
 Python EDA project analysing 75,000 appointments (2022–2024) to understand no-shows, patient engagement, revenue loss, and doctor utilisation across 15 cities.
 
+**Quick review:** [Notebook](notebooks/Apollo_NoShow_Analysis_Final.ipynb) · [HTML report](reports/Apollo_NoShow_Analysis_Final.html) · [Key findings](docs/key-findings.md)
+
 ## Key findings
 
 - **Outcome split:** 55,275 Completed (73.7%), 11,584 No-Show (15.9% of eligible), 5,793 Cancelled, 2,348 Scheduled.
@@ -21,12 +23,6 @@ Python EDA project analysing 75,000 appointments (2022–2024) to understand no-
 
 - Python, pandas, matplotlib, Jupyter
 - EDA, data cleaning, fact–dimension join, groupby/rate analysis, visualisation
-
-## Files
-
-- Notebook: [`notebooks/Apollo_NoShow_Analysis_Final.ipynb`](notebooks/Apollo_NoShow_Analysis_Final.ipynb)
-- HTML report: [`reports/Apollo_NoShow_Analysis_Final.html`](reports/Apollo_NoShow_Analysis_Final.html)
-- Details: [`docs/key-findings.md`](docs/key-findings.md) · [`docs/business-questions.md`](docs/business-questions.md)
 
 ## Notes
 
